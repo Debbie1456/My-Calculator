@@ -1,0 +1,43 @@
+body {
+  background-color: slategray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 10px;
+}
+
+#container {
+  display: grid;
+  width: 100%;
+  max-width: 350px;
+  padding: 20px;
+  border: 1px solid whitesmoke;
+  border-radius: 10px;
+}
+
+#display {
+  margin-bottom: 20px;
+  text-align: right;
+  border-radius: 10px;
+  height: 60px;
+  font-size: 1.5rem;
+  width: 100%;
+  color: white;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  border-radius: 10px;
+  border-color: slategrey;
+  outline: none;
+  box-shadow: 5px 5px 5px;
+  padding: 15px;
+  font-size: 1.2rem;
+}
